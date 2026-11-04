@@ -1,3 +1,0 @@
-#!/usr/bin/with-contenv bash
-cd /opt/gateway || exit 1
-exec s6-setuidgid abc node server.js
